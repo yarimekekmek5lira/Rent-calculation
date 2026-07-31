@@ -1,0 +1,24 @@
+#ifndef EV_H
+#define EV_H
+#include <iostream>
+#include <string>
+using namespace std;
+class Ev{
+    private:
+    int odaSayisi;
+    int metrekare;
+    bool bahceliMi;
+    
+    public:
+    Ev(int oda, int metre, bool bahce);
+    Ev();
+    void setOdaSayisi(int odaSayisi);//bura
+    int getOdaSayisi();
+    void setMetrekare(int metrekare);//bura;
+    int getMetrekare();
+    void setBahceliMi(bool bahceliMi);
+    bool getBahceliMi();
+    int kiraHesapla();
+    void yazdir();
+};
+#endif

@@ -1,0 +1,11 @@
+#include "Ev.h"
+int main(){
+    Ev e1(3,120,1);
+    Ev e2;
+    e2.setOdaSayisi(2);
+    e2.setMetrekare(90);
+    e2.setBahceliMi(0);
+    e1.yazdir();
+    e2.yazdir();
+    return 0;
+}

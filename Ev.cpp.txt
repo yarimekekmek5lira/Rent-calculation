@@ -1,0 +1,43 @@
+#include "Ev.h"
+Ev::Ev(int oda, int metre, bool bahce){
+    odaSayisi = oda;
+    metrekare = metre;
+    bahceliMi = bahce;
+}
+Ev::Ev(){
+    odaSayisi = 0;
+    metrekare = 0;
+    bahceliMi = 0;
+}
+void Ev::setOdaSayisi(int odaSayisi){
+    this -> odaSayisi = odaSayisi;
+}
+int Ev::getOdaSayisi(){
+    return odaSayisi;
+}
+void Ev::setMetrekare(int metrekare){
+    this -> metrekare = metrekare;
+}
+int Ev::getMetrekare(){
+    return metrekare;
+}
+void Ev::setBahceliMi(bool bahceliMi){
+    this -> bahceliMi = bahceliMi;
+}
+bool Ev::getBahceliMi(){
+    return bahceliMi;
+}
+int Ev::kiraHesapla(){
+    if(bahceliMi == 0){
+        return ((odaSayisi * 6000) + (metrekare * 240));
+    }
+    else{
+        return ((odaSayisi * 6000) + (metrekare * 240) + 10000);
+    }
+}
+void Ev::yazdir(){
+    cout << "Oda Sayisi: " << odaSayisi << endl;
+    cout << "Metrekare: " << metrekare << endl;
+    cout << "Bahceli Mi: " << bahceliMi << endl;
+    cout << "Kira: " << kiraHesapla() << " TL"<< endl;
+}
